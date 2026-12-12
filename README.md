@@ -68,3 +68,7 @@ They're kept in the system keyring too, or else in
     python3 -m unittest test_wme_download
 
 They run the script, and curl, against a fake of the API.
+
+## License
+
+[0BSD](LICENSE): do what you want with it.
