@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wme-download"
+version = "0.1.0"
+description = "Download Wikimedia Enterprise snapshots, resuming where a download stopped"
+readme = "README.md"
+requires-python = ">=3.9"
+# Optional for wme_download.py run by itself
+dependencies = ["keyring"]
+
+[project.scripts]
+wme-download = "wme_download:main"
+
+[tool.setuptools]
+py-modules = ["wme_download"]
